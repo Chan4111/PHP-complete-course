@@ -1,0 +1,37 @@
+<?xml version="1.0"?><SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"><SOAP-ENV:Header></SOAP-ENV:Header><SOAP-ENV:Body>
+<OTA_HotelResRQ xmlns="http://www.opentravel.org/OTA/2003/05" EchoToken="202603190100" TimeStamp="2026-03-19T01:00:23.241+08:00" Version="2.2">
+  <POS>
+    <Source>
+      <RequestorID MessagePassword="4356" Type="5" ID="3456">
+        <CompanyName Code="C" CodeContext="325"></CompanyName>
+      </RequestorID>
+    </Source>
+  </POS>
+  <UniqueID Type="501" ID="Tes3131T78609876"></UniqueID>
+  <ResGuests>
+        <ResGuest ArrivalTime="14:00">
+          <Profiles>
+            <ProfileInfo>
+              <Profile>
+                <Customer>
+                  <PersonName>
+                    <GivenName>LE XUAN</GivenName>
+                    <Surname>YONG</Surname>
+                  </PersonName>
+                  <ContactPerson>
+                    <PersonName>
+                      <GivenName>LE XUAN</GivenName>
+                      <Surname>YONG</Surname>
+                    </PersonName>
+                    <Telephone PhoneNumber="435678"></Telephone>
+                    <Email>5346gfdg@guest.trip.com</Email>
+                    <Email>5347gfdg@guest.trip.com</Email>
+                    <Email>5348gfdg@guest.trip.com</Email>
+                  </ContactPerson>
+                </Customer>
+              </Profile>
+            </ProfileInfo>
+          </Profiles>
+        </ResGuest>
+      </ResGuests>
+</OTA_HotelResRQ></SOAP-ENV:Body></SOAP-ENV:Envelope>

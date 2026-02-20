@@ -1,0 +1,84 @@
+{
+  "node": {
+    "reservationIds": [
+      { "id": "34343434343", "idSource": "EXPEDIA" },
+      { "id": "", "idSource": "SUPPLIER" }
+    ],
+    "rateIds": [
+      { "id": "76565656", "idSource": "EXPEDIA" },
+      { "id": "76556565", "idSource": "SUPPLIER" }
+    ],
+    "unitIds": [
+      { "id": "32323243", "idSource": "EXPEDIA" },
+      { "id": "67676665454", "idSource": "SUPPLIER" }
+    ],
+    "reconciliationEligibility": {
+      "validScenarios": [],
+      "invalidScenarios": [
+        {
+          "scenario": "NO_SHOW",
+          "reason": "Reservation check-in date is today or in the future and it cannot be reconciled."
+        },
+        {
+          "scenario": "GUEST_REQUESTED_CANCEL",
+          "reason": "Reservation check-in date is today or in the future and it cannot be reconciled."
+        },
+        {
+          "scenario": "MODIFY_DATES",
+          "reason": "Reservation check-in date is today or in the future and it cannot be reconciled."
+        },
+        {
+          "scenario": "REFUND",
+          "reason": "Reservation check-in date is today or in the future and it cannot be reconciled."
+        }
+      ]
+    },
+    "isReconciled": false,
+    "reconciliationType": null,
+    "id": "343433444",
+    "adultCount": 2,
+    "childCount": 0,
+    "totalGuestCount": 2,
+    "creationDateTime": "2026-02-18T03:09:00.000Z",
+    "lastUpdatedDateTime": "2026-02-18T03:09:00.000Z",
+    "checkInDate": "2026-05-10",
+    "checkOutDate": "2026-05-12",
+    "source": "Expedia Affiliate Network",
+    "businessModel": "EXPEDIA_COLLECT",
+    "remittanceType": "NET",
+    "supplierOperatingModel": "MERCHANT",
+    "status": "BOOKED",
+    "primaryGuest": {
+      "emailAddress": "yco39xnc2s@m.expediapartnercentral.com",
+      "firstName": "RICARDO",
+      "lastName": "TENDILLA FERRO",
+      "phoneNumbers": [
+        {
+          "countryCode": "54",
+          "areaCode": "11",
+          "number": "51733980"
+        }
+      ]
+    },
+    "amounts": {
+      "summary": [
+        {
+          "type": "BASE",
+          "amount": { "currencyCode": "EUR", "amount": "341.82" }
+        },
+        {
+          "type": "DISCOUNT",
+          "amount": { "currencyCode": "EUR", "amount": "-34.18" }
+        },
+        {
+          "type": "TAX",
+          "amount": { "currencyCode": "EUR", "amount": "25.22" }
+        },
+        {
+          "type": "PAYOUT",
+          "amount": { "currencyCode": "EUR", "amount": "277.5" }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reservation>
+
+  <booked_at>2026-02-08T13:34:10+00:00</booked_at>
+  <commissionamount>39.67</commissionamount>
+  <currencycode>EUR</currencycode>
+
+  <customer>
+    <address>test address 1</address>
+    <cc_current_balance>233.37</cc_current_balance>
+    <cc_cvc/>
+    <cc_expiration_date/>
+    <cc_name/>
+    <cc_number/>
+    <cc_type/>
+    <city>Oraya</city>
+    <company>Motos honda</company>
+    <countrycode>ES</countrycode>
+    <currencycode>EUR</currencycode>
+    <dc_issue_number/>
+    <dc_start_date/>
+    <email>test@guest.com</email>
+    <first_name>carlosiam</first_name>
+    <last_name>caminos</last_name>
+    <remarks><![CDATA[
+      ** THIS RESERVATION HAS BEEN PRE-PAID **
+      BOOKING NOTE : Payment charge is EUR 3.03381
+      Approximate time of arrival: between 22:00 and 23:00
+    ]]></remarks>
+    <telephone>+56 333 44 12 77</telephone>
+    <zip>67856</zip>
+  </customer>
+
+  <date>2026-02-08</date>
+  <hotel_id>6565645</hotel_id>
+  <hotel_name>Casa Mozárabes AP</hotel_name>
+  <id>5433434343</id>
+  <modified_at>2026-02-08T13:34:18+00:00</modified_at>
+
+  <reservation_extra_info>
+    <booker>
+      <name>
+        <affiliation 
+          name="Motos honda" 
+          number="esdfd343f" 
+          numbertype="vat" 
+          type="company"/>
+      </name>
+    </booker>
+
+    <flags>
+      <flag name="booker_is_genius"/>
+    </flags>
+
+    <payer>
+      <payments>
+        <payment 
+          amount="233.37" 
+          currency="EUR" 
+          payment_type="payment_on_Booking.com" 
+          payout_type="BankTransfer"/>
+      </payments>
+    </payer>
+  </reservation_extra_info>
+
+  <room>
+    <arrival_date>2026-02-12</arrival_date>
+    <departure_date>2026-02-14</departure_date>
+    <commissionamount>39.67</commissionamount>
+    <currencycode>EUR</currencycode>
+
+    <guest_counts>
+      <guest_count count="4" type="adult"/>
+    </guest_counts>
+
+    <guest_name>carlosima caminosa</guest_name>
+    <id>654554343</id>
+    <name>Apartamento de 3 dormitorios</name>
+
+    <price date="2026-02-12" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">65.49</price>
+
+    <price date="2026-02-13" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">117.88</price>
+
+    <roomreservation_id>454343434343</roomreservation_id>
+    <smoking>0</smoking>
+    <totalprice>183.37</totalprice>
+  </room>
+
+  <status>new</status>
+  <time>14:34:10</time>
+  <totalprice>183.37</totalprice>
+
+</reservation>
+<reservation>
+
+  <booked_at>2027-02-08T13:34:10+00:00</booked_at>
+  <commissionamount>40.67</commissionamount>
+  <currencycode>EUR</currencycode>
+
+  <customer>
+    <address>test address 2</address>
+    <cc_current_balance>633.37</cc_current_balance>
+    <cc_cvc/>
+    <cc_expiration_date/>
+    <cc_name/>
+    <cc_number/>
+    <cc_type/>
+    <city>Lucknow</city>
+    <company>chandan</company>
+    <countrycode>ES</countrycode>
+    <currencycode>EUR</currencycode>
+    <dc_issue_number/>
+    <dc_start_date/>
+    <email>chandan@guest.com</email>
+    <first_name>chandan </first_name>
+    <last_name>Kumar</last_name>
+    <remarks><![CDATA[
+      ** THIS RESERVATION HAS BEEN PRE-PAID **
+      BOOKING NOTE : Payment charge is EUR 3.03381
+      Approximate time of arrival: between 22:00 and 23:00
+    ]]></remarks>
+    <telephone>+56 333 44 12 88</telephone>
+    <zip>67865</zip>
+  </customer>
+
+  <date>2026-02-10</date>
+  <hotel_id>6565446</hotel_id>
+  <hotel_name>Casa Mozárabes AP</hotel_name>
+  <id>5433434398</id>
+  <modified_at>2026-02-08T13:34:18+00:00</modified_at>
+
+  <reservation_extra_info>
+    <booker>
+      <name>
+        <affiliation 
+          name="Chandan kumar" 
+          number="esdtd343z" 
+          numbertype="vat" 
+          type="company"/>
+      </name>
+    </booker>
+
+    <flags>
+      <flag name="booker_is_genius"/>
+    </flags>
+
+    <payer>
+      <payments>
+        <payment 
+          amount="233.37" 
+          currency="EUR" 
+          payment_type="payment_on_Booking.com" 
+          payout_type="BankTransfer"/>
+      </payments>
+    </payer>
+  </reservation_extra_info>
+
+  <room>
+    <arrival_date>2026-02-12</arrival_date>
+    <departure_date>2026-02-14</departure_date>
+    <commissionamount>98.67</commissionamount>
+    <currencycode>EUR</currencycode>
+
+    <guest_counts>
+      <guest_count count="5" type="adult"/>
+    </guest_counts>
+
+    <guest_name>Chandan kumar</guest_name>
+    <id>754554343</id>
+    <name>Apartamento de 3 dormitorios</name>
+
+    <price date="2026-02-12" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">65.49</price>
+
+    <price date="2026-02-13" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">117.88</price>
+
+    <roomreservation_id>454343434343</roomreservation_id>
+    <smoking>0</smoking>
+    <totalprice>183.37</totalprice>
+  </room>
+
+  <status>new</status>
+  <time>14:34:10</time>
+  <totalprice>183.37</totalprice>
+
+</reservation>
+<reservation>
+
+  <booked_at>2026-02-08T13:34:10+00:00</booked_at>
+  <commissionamount>39.67</commissionamount>
+  <currencycode>EUR</currencycode>
+
+  <customer>
+    <address>test address 3</address>
+    <cc_current_balance>283.37</cc_current_balance>
+    <cc_cvc/>
+    <cc_expiration_date/>
+    <cc_name/>
+    <cc_number/>
+    <cc_type/>
+    <city>patna</city>
+    <company>Prashant</company>
+    <countrycode>ES</countrycode>
+    <currencycode>EUR</currencycode>
+    <dc_issue_number/>
+    <dc_start_date/>
+    <email>Prashant@guest.com</email>
+    <first_name>prashant</first_name>
+    <last_name>Kumar</last_name>
+    <remarks><![CDATA[
+      ** THIS RESERVATION HAS BEEN PRE-PAID **
+      BOOKING NOTE : Payment charge is EUR 3.03381
+      Approximate time of arrival: between 22:00 and 23:00
+    ]]></remarks>
+    <telephone>+56 333 44 12 77</telephone>
+    <zip>67856</zip>
+  </customer>
+
+  <date>2026-02-08</date>
+  <hotel_id>6565645</hotel_id>
+  <hotel_name>Casa Mozárabes AP</hotel_name>
+  <id>5433494343</id>
+  <modified_at>2026-02-08T13:34:18+00:00</modified_at>
+
+  <reservation_extra_info>
+    <booker>
+      <name>
+        <affiliation 
+          name="prsahant Kumar" 
+          number="esdfd343f" 
+          numbertype="vat" 
+          type="company"/>
+      </name>
+    </booker>
+
+    <flags>
+      <flag name="booker_is_genius"/>
+    </flags>
+
+    <payer>
+      <payments>
+        <payment 
+          amount="233.37" 
+          currency="EUR" 
+          payment_type="payment_on_Booking.com" 
+          payout_type="BankTransfer"/>
+      </payments>
+    </payer>
+  </reservation_extra_info>
+
+  <room>
+    <arrival_date>2026-02-12</arrival_date>
+    <departure_date>2026-02-14</departure_date>
+    <commissionamount>39.67</commissionamount>
+    <currencycode>EUR</currencycode>
+
+    <guest_counts>
+      <guest_count count="4" type="adult"/>
+    </guest_counts>
+
+    <guest_name>carlosima caminosa</guest_name>
+    <id>654554343</id>
+    <name>Apartamento de 3 dormitorios</name>
+
+    <price date="2026-02-12" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">65.49</price>
+
+    <price date="2026-02-13" genius_rate="yes" rate_id="298916"
+           rewritten_from_id="0"
+           rewritten_from_name="European Economic Area">117.88</price>
+
+    <roomreservation_id>454343434343</roomreservation_id>
+    <smoking>0</smoking>
+    <totalprice>183.37</totalprice>
+  </room>
+
+  <status>new</status>
+  <time>14:34:10</time>
+  <totalprice>183.37</totalprice>
+
+</reservation>

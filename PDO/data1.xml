@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<booking ref="4534343-232345433">
+
+    <firstname>Rosezu</firstname>
+    <lastname>Biwert</lastname>
+    <email>rbiwert@nd.in</email>
+    <nationality>USA</nationality>
+    <tel>+01 434343434</tel>
+    <arrivaltime>10:00</arrivaltime>
+    <creationdatetime>2026-02-06 02:46:05</creationdatetime>
+
+    <guests>
+        <guest name="Rosezu Biwert" age="30" type="ADULT"/>
+        <guest name="John Biwert" age="28" type="ADULT"/>
+        <guest name="Jane Biwert" age="5" type="CHILD"/>
+        <guest name="Rale Doe" age="30" type="ADULT"/>
+        <guest name="JohPan Doe" age="28" type="ADULT"/>
+        <guest name="Jack Doe" age="3" type="CHILD"/>
+
+    </guests>
+
+    <nights>
+        <roomtype roomtypeid="6545554">
+            <night date="2026-02-15" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+            <night date="2026-02-16" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+            <night date="2026-02-17" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+        </roomtype>
+
+        <roomtype roomtypeid="6545555">
+            <night date="2026-02-15" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+            <night date="2026-02-16" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+            <night date="2026-02-17" isbreakfastincluded="0" pax="3" price="69.00" rateplanid="233233"/>
+        </roomtype>
+    </nights>
+
+    <bill 
+        OTAcommission="104.20" 
+        OTAdue="0.00" 
+        currency="EUR" 
+        due="703.80" 
+        paid="104.20" 
+        paymenttype="Deposit"
+    />
+
+    <cancellationrules>
+        <cancellableuntil>2026-02-14 23:00:00</cancellableuntil>
+    </cancellationrules>
+
+</booking>
