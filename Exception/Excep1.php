@@ -32,8 +32,4 @@ Try-catch methord
 */
 echo "<br>So Solve this problem we can use try-catch method";
 
-
-
-
-
 ?>

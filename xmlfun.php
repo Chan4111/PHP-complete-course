@@ -43,10 +43,10 @@ echo "</pre>";
 
 echo "<h3>As Associative Array (Key => Value):</h3>";
 echo "<pre>";
-print_r("GivenName: " . $contactArray['PersonName']['GivenName'] . "\n");
+echo "GivenName: " . $contactArray['PersonName']['GivenName'] . "\n";
 echo "Surname: " . $contactArray['PersonName']['Surname'] . "\n";
 echo "PhoneNumber: " . $contactArray['Telephone']['PhoneNumber'] . "\n";
 echo "Email: " . $contactArray['Email'] . "\n";
-echo "</pre>";
+echo "</pre>"; 
 
 ?>

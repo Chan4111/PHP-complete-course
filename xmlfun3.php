@@ -1,13 +1,13 @@
 <?php
 
-echo '<h5>Welcome to the xml sample using Regex.</h5>';
+echo '<h5>Welcome to the xml sample using Regex By using single function.</h5>';
 
 $xml = file_get_contents('data.xml');
 
 function getContactPerson($xml) {
 
    $pattern = '#<ContactPerson>.*?<GivenName>(.*?)</GivenName>.*?<Surname>(.*?)</Surname>.*?PhoneNumber="(.*?)".*?<Email>(.*?)</Email>.*?</ContactPerson>#s';
-   
+
     if (preg_match($pattern, $xml, $match)) {
 
         return [

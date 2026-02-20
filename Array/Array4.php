@@ -18,7 +18,6 @@ $arr =array(
 );
 
 $arr['mobile'] =array(216444539,73536271,838356728);
-$arr['mobile'] =array([2]=>545125521);
 echo "<pre>";
 print_r($arr);
 echo "</pre>";

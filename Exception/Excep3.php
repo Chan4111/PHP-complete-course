@@ -22,9 +22,4 @@ errorMessage(3)."<br/>";
 errorMessage(5)."<br/>";
 errorMessage(0)."<br/>";
 
-
-
-
-
-
 ?>

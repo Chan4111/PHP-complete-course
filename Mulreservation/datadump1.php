@@ -47,7 +47,7 @@ try {
         return $filename;
     }
 
-    // ✅ Usage examples:
+    //for a signal table data dump:
     $file1 = dump("reservations"); // single table dump
     echo "Single table dumped at: $file1\n";
 
